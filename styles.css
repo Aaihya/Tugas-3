@@ -1,0 +1,93 @@
+body{
+    margin: 0;
+}
+.navbar-container{
+    display: flex;
+    background-color: white;
+    padding: 20px 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-list ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.brand-logo img{
+    height: 60px;
+}
+.nav-list ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.content{
+    display: flex;
+    margin: 0 100px;
+    gap: 50px;
+    align-items: center;
+}
+.content-image img{
+    height: 250px;
+}
+.title{
+    font-size: 65px;
+    margin-bottom: 0;
+    justify-content: space-between;
+}
+.content-text{
+    flex: 1;
+}
+.social-media{
+    background: red;
+    width: auto;
+    padding: 10px 0;
+    border-radius: 10px;
+}
+.social-media ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.social-media ul li{
+    margin: 15px;
+    text-align: center;
+}
+.social-media ul li a{
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+}
+.logo-social{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.content-text h1{
+    font-size: 250px;
+    font-weight: bold;
+    width: 200px;
+    margin: 0;
+    line-height: 1.2;
+    letter-spacing: 8px;
+}
+#more-info-btn{
+    background: red;          
+    color: white;                 
+    border: 2px solid red;      
+    padding: 10px 20px;         
+    border-radius: 8px;         
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.content-text h1:last-child {
+    margin-top: 10px;     
+}
+.content p {
+    margin: 20px 0;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
